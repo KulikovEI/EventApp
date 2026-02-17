@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="../Event/Event.csproj" Id="3d180410-8b7e-4acc-9495-854fa12542b6" />
+  <Project Path="EventApp.csproj" Id="2118d722-a342-4852-a218-90edb4a89277" />
+</Solution>
